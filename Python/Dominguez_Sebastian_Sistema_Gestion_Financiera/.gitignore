@@ -1,0 +1,20 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datos locales y archivos universitarios
+/datos/
+/src/datos/
+/datos_demo/
+*.dat
+
+# IDE y compilaciones
+.idea/
+.vscode/
+.bsp/
+/target/
+/project/target/
+/project/project/

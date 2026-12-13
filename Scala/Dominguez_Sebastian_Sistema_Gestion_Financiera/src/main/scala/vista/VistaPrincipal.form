@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="vista.VistaPrincipal">
+  <grid id="27dc6" binding="rootPanel" layout-manager="GridLayoutManager" row-count="3" column-count="8" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="747" height="400"/>
+    </constraints>
+    <properties>
+      <font name="SansSerif" size="16" style="0"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <component id="ffa2c" class="javax.swing.JButton" binding="metasButton">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="SansSerif" size="16" style="0"/>
+          <text value="Metas"/>
+        </properties>
+      </component>
+      <component id="416e1" class="javax.swing.JButton" binding="presupuestoButton" default-binding="true">
+        <constraints>
+          <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="SansSerif" size="16" style="0"/>
+          <text value="Presupuesto"/>
+        </properties>
+      </component>
+      <component id="2af7b" class="javax.swing.JButton" binding="AcercaDeButton">
+        <constraints>
+          <grid row="0" column="6" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="SansSerif" size="16" style="0"/>
+          <text value="Acerca De"/>
+        </properties>
+      </component>
+      <component id="9d46f" class="javax.swing.JButton" binding="transaccionesButton" default-binding="true">
+        <constraints>
+          <grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="SansSerif" size="16" style="0"/>
+          <text value="Transacciones"/>
+        </properties>
+      </component>
+      <component id="d22d5" class="javax.swing.JButton" binding="reporteButton" default-binding="true">
+        <constraints>
+          <grid row="0" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="SansSerif" size="16" style="0"/>
+          <text value="Reporte"/>
+        </properties>
+      </component>
+      <component id="64ce8" class="javax.swing.JButton" binding="notificacionesbutton">
+        <constraints>
+          <grid row="0" column="5" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="SansSerif" size="16" style="0"/>
+          <text value="Notificaciones"/>
+        </properties>
+      </component>
+      <grid id="9591d" binding="panelImagenFondo" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="0" left="0" bottom="0" right="0"/>
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="8" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="SansSerif" size="16" style="0"/>
+        </properties>
+        <border type="none"/>
+        <children/>
+      </grid>
+      <toolbar id="cc702">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="8" vsize-policy="0" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="-1" height="20"/>
+          </grid>
+        </constraints>
+        <properties>
+          <enabled value="false"/>
+          <font name="SansSerif" size="16" style="0"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="ca443" class="javax.swing.JLabel" binding="lblSaldo">
+            <constraints/>
+            <properties>
+              <font name="SansSerif" size="16" style="0"/>
+              <text value="Saldo: $0"/>
+            </properties>
+          </component>
+        </children>
+      </toolbar>
+    </children>
+  </grid>
+</form>

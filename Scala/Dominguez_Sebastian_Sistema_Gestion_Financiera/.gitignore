@@ -1,0 +1,14 @@
+/target/
+/project/target/
+/project/project/
+/out/
+/.idea/
+/.bsp/
+/.bloop/
+/.metals/
+/.scala-build/
+/.vscode/
+*.iml
+*.class
+/datos/
+/datos-demo/
